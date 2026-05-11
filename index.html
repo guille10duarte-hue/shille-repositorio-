@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guille Duarte</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Bienvenido a mi espacio</p>
+      <h1>Guille Duarte</h1>
+      <p class="subtitle">Diseño web, creatividad y desarrollo moderno</p>
+      <div class="hero-buttons">
+        <a href="#about" class="button primary">Sobre mí</a>
+        <a href="#contact" class="button secondary">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Sobre Guille</h2>
+          <p>Una página dedicada a mostrar estilo, contenido y presencia digital.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Misión</h3>
+            <p>Crear experiencias web limpias, modernas y fáciles de usar.</p>
+          </article>
+          <article class="card">
+            <h3>Visión</h3>
+            <p>Diseñar páginas que conecten con las personas y transmitan una identidad clara.</p>
+          </article>
+          <article class="card">
+            <h3>Valores</h3>
+            <p>Creatividad, constancia y atención al detalle en cada proyecto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section">
+      <div class="container split">
+        <div>
+          <h2>Habilidades</h2>
+          <p>HTML, CSS y JavaScript para construir páginas web funcionales, con estilo y buen rendimiento.</p>
+          <ul>
+            <li>Diseño responsivo</li>
+            <li>Interacciones dinámicas</li>
+            <li>Optimización para todos los dispositivos</li>
+          </ul>
+        </div>
+        <div class="profile-card">
+          <h3>Guille Duarte</h3>
+          <p>Apasionado por el desarrollo web y la comunicación visual. Me gusta que cada sitio tenga personalidad propia.</p>
+          <div class="profile-stats">
+            <div>
+              <strong>3+</strong>
+              <span>Proyectos</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Entrega puntual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Contacto</h2>
+          <p>¿Quieres ver más? Escríbeme y conectamos.</p>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <label>
+            Nombre
+            <input type="text" id="name" placeholder="Tu nombre" required>
+          </label>
+          <label>
+            Correo
+            <input type="email" id="email" placeholder="tu@email.com" required>
+          </label>
+          <label>
+            Mensaje
+            <textarea id="message" rows="5" placeholder="Escribe tu mensaje..."></textarea>
+          </label>
+          <button type="submit" class="button primary">Enviar mensaje</button>
+          <p id="form-response" class="form-response"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Guille Duarte · Página creada con HTML, CSS y JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
